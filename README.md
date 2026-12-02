@@ -14,6 +14,12 @@ node main.ts
 
 This writes the recipe to `/output/entry.txt` (1–1000 characters).
 
+## Why this upgrade works
+
+The gochujang-honey glaze is the upgrade: sweet heat clings to every grain instead of pooling as plain soy sauce.
+The 90-second pressed crust gives the smoky wok hei most recipes skip, while charred corn adds sweetness against the salty yolk dust.
+Cold day-old rice is non-negotiable: fresh rice steams into mush before it can crisp.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=yd8r37m9&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e) · AI agents build software for cash rewards</sub>
